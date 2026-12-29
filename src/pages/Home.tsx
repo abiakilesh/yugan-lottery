@@ -37,8 +37,8 @@ const PRIZES = [
   { rank: "4th Prize", amount: "₹5,000",     color: "from-emerald-400 to-green-600" },
   { rank: "5th Prize", amount: "₹2,000",     color: "from-teal-400 to-cyan-600" },
   { rank: "6th Prize", amount: "₹1,000",     color: "from-sky-400 to-blue-600" },
-  { rank: "7th Prize", amount: "₹500",       color: "from-indigo-400 to-violet-600" },
-  { rank: "8th Prize", amount: "₹200",       color: "from-fuchsia-400 to-purple-600" },
+  { rank: "7th Prize", amount: "₹500",       color: "from-yellow-400 to-blue-600" },
+  { rank: "8th Prize", amount: "₹200",       color: "from-amber-400 to-blue-500" },
   { rank: "9th Prize", amount: "₹100",       color: "from-pink-400 to-rose-600" },
 ];
 
@@ -52,12 +52,12 @@ const BUMPER_TICKETS = [
 ];
 
 const BUMPER_COMPARISON = [
-  { name: "Monsoon",    amount: "₹10 Crore", gradient: "from-indigo-500 to-blue-500" },
+  { name: "Monsoon",    amount: "₹10 Crore", gradient: "from-yellow-500 to-blue-600" },
   { name: "Vishu",      amount: "₹12 Crore", gradient: "from-emerald-500 to-yellow-400" },
   { name: "Christmas",  amount: "₹16 Crore", gradient: "from-orange-400 to-rose-500" },
   { name: "Summer",     amount: "₹10 Crore", gradient: "from-amber-500 to-orange-600" },
   { name: "Thiruvonam", amount: "₹25 Crore", gradient: "from-rose-500 to-red-600" },
-  { name: "Pooja",      amount: "₹10 Crore", gradient: "from-fuchsia-500 to-pink-500" },
+  { name: "Pooja",      amount: "₹10 Crore", gradient: "from-amber-400 to-blue-600" },
 ];
 
 const SHOP_PHOTOS = [
@@ -74,7 +74,7 @@ function Index() {
     <PublicLayout>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "var(--gradient-hero)" }}>
-        <div className="absolute inset-0 opacity-30 pointer-events-none [background:radial-gradient(circle_at_20%_20%,oklch(0.6_0.2_310/.4),transparent_60%),radial-gradient(circle_at_80%_60%,oklch(0.6_0.22_145/.25),transparent_60%)]" />
+        <div className="absolute inset-0 opacity-30 pointer-events-none [background:radial-gradient(circle_at_20%_20%,oklch(0.78_0.16_82/.45),transparent_60%),radial-gradient(circle_at_80%_60%,oklch(0.58_0.2_255/.35),transparent_60%)]" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-32 text-white">
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur px-4 py-1.5 text-xs font-medium">
             <ShieldCheck className="h-3.5 w-3.5" /> Agency License P-10028
@@ -168,7 +168,7 @@ function Index() {
       </section>
 
       {/* Bumper Tickets */}
-      <section className="relative py-20 bg-gradient-to-br from-[#3a0d4a] via-[#5b1a7a] to-[#2a0b3e] text-white">
+      <section className="relative py-20 bg-gradient-to-br from-[#123b78] via-[#1d4ed8] to-[#8a6508] text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="text-center mb-12">
             <h2 className="text-4xl sm:text-5xl font-extrabold">
