@@ -48,7 +48,7 @@ function ContactPage() {
                 className="w-full h-full"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=yugan+lucky+centre,Palakkad,Kerala&output=embed"
+                src="https://www.google.com/maps?q=KSTC+Bus+Stand,Palakkad,Kerala&output=embed"
               />
             </div>
           </div>
@@ -60,7 +60,8 @@ function ContactPage() {
               setSubmitting(true);
               const fd = new FormData(e.currentTarget);
               const msg = `Hello, I'm ${fd.get("name")} (${fd.get("phone")}). ${fd.get("message")}`;
-              window.open(`https://wa.me/918891926998?text=${encodeURIComponent(msg)}`, "_blank");
+              const whatsappNumber = SITE.whatsapp.replace(/\D/g, "");
+              window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
               toast.success("Opening WhatsApp to send your message…");
               setSubmitting(false);
               (e.target as HTMLFormElement).reset();

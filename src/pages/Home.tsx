@@ -168,7 +168,10 @@ function Index() {
       </section>
 
       {/* Bumper Tickets */}
-      <section className="relative py-20 bg-gradient-to-br from-[#123b78] via-[#1d4ed8] to-[#8a6508] text-white">
+      <section
+        className="relative py-20 text-white"
+        style={{ background: "linear-gradient(135deg, oklch(0.27 0.07 255), oklch(0.34 0.09 78), oklch(0.21 0.06 255))" }}
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="text-center mb-12">
             <h2 className="text-4xl sm:text-5xl font-extrabold">
